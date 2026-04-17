@@ -1,0 +1,46 @@
+<div class="container mt-4" style="max-width: 600px;">
+  <h2>{{ isEditMode ? 'Edit Task' : 'New Task' }}</h2>
+
+  <form [formGroup]="taskForm" (ngSubmit)="submit()">
+
+    <div class="mb-3">
+      <label class="form-label">Title <span class="text-danger">*</span></label>
+      <input
+        type="text"
+        class="form-control"
+        formControlName="title"
+        [class.is-invalid]="taskForm.get('title')?.invalid && taskForm.get('title')?.touched"
+      />
+      <div class="invalid-feedback">
+        Title is required (max 200 characters).
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Description</label>
+      <textarea
+        class="form-control"
+        rows="3"
+        formControlName="description">
+      </textarea>
+    </div>
+
+    <div class="mb-3 form-check">
+      <input
+        type="checkbox"
+        class="form-check-input"
+        id="isCompleted"
+        formControlName="isCompleted"
+      />
+      <label class="form-check-label" for="isCompleted">Mark as Completed</label>
+    </div>
+
+    <div class="d-flex gap-2">
+      <button type="submit" class="btn btn-success" [disabled]="taskForm.invalid">
+        {{ isEditMode ? 'Update' : 'Create' }}
+      </button>
+      <button type="button" class="btn btn-secondary" (click)="cancel()">Cancel</button>
+    </div>
+
+  </form>
+</div>

@@ -11,9 +11,3 @@ A full-stack task management application built using **.NET** and **Angular** to
 * 🗂️ Organized Task Management
 
 ---
-
-
-
-
-
-

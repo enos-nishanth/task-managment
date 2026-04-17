@@ -1,0 +1,102 @@
+/* Container */
+.container {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Heading */
+h2 {
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 500;
+  color: #34495e;
+}
+
+/* Input & Textarea */
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  padding: 10px 12px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Focus effect */
+.form-control:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+/* Validation */
+.is-invalid {
+  border-color: #e74c3c !important;
+}
+
+.invalid-feedback {
+  font-size: 13px;
+}
+
+/* Checkbox */
+.form-check-input {
+  cursor: pointer;
+}
+
+.form-check-label {
+  margin-left: 5px;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Submit button */
+.btn-success {
+  background: linear-gradient(135deg, #4CAF50, #2ecc71);
+  border: none;
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #43a047, #27ae60);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+}
+
+/* Cancel button */
+.btn-secondary {
+  background-color: #95a5a6;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background-color: #7f8c8d;
+}
+
+/* Disabled */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Button spacing */
+.d-flex.gap-2 {
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .container {
+    padding: 20px;
+  }
+}
